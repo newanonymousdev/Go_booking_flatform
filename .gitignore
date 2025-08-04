@@ -1,0 +1,8 @@
+**/.DS_Store
+**/.env*
+*.swp
+*.swo
+*.log
+.vscode/
+
+Go_booking_flatform
